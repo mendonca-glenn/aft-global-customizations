@@ -1,4 +1,2 @@
-variable "oam_sink_arn" {
-  description = "CloudWatch OAM sink ARN in OperationsTooling account"
-  type        = string
-}
+# No variables required for global customizations.
+# All configuration is derived from data sources (account ID, region).
